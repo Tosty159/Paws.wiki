@@ -1,5 +1,4 @@
 # Lexicon
-The Paws' lexicon is made up of four main categories:
 ## Data types
 Data types are identifying labels that indicate the kind of value the program is interacting with. In Paws, they are as follows:
 * `int`: The int data type represents an integer in mathematics. It is 4 bytes in memory.
