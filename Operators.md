@@ -46,7 +46,7 @@ This section will be sub-divided based on the entries of the table in the previo
 * The AND operator `&` performs logical AND on every bit of the left operand with the bit of the right operand found at the same position.
 * The OR operator `|` performs logical OR on every bit of the left operand with the bit of the right operand found at the same position.
 * The XOR operator `^` performs logical XOR on every bit of the left operand with the bit of the right operand found at the same position.
-* The typing operator `:` assigns a data type(right operand) to a symbol(left operand).
+* The typing operator `:` assigns a data type (right operand) to a [symbol](https://github.com/Tosty159/Paws/wiki/Syntax#symbols) (left operand).
 
 ## Ternary transfix
 * The conditional operator `?:` takes a boolean as its first operand and returns its second if the boolean is true, or its third operand if otherwise.
