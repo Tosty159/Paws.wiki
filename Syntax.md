@@ -22,15 +22,7 @@ A symbol is a component in the program with a given identifier. They are defined
 A pointer is a variable, or a constant, that stores the address of another variable as an `int`; however, it does not have the `int` data type. And instead, the data type of a pointer is reflexive of the data type of the variable whose address it stores using the pointer operator `@`.
 
 ## Operators
-Operators are instructions for the program to manipulate any component of the Paws language Lexicon. They are identified by their arity, and their affix notation. **This should be its own wiki page, and the table is incomplete.**
-
-|           |   Unary    | Binary | Ternary | Quaternary | Unspecified |
-|-----------|------------|--------|---------|------------|-------------|
-| Prefix    | `-`, `+`   |        |         |            |             |
-| Infix     |            | `+`, `-`, `*`, `/`, `=`, `+=`, `-=`, `*=`, `/=`, `==`, `<`, `<=`, `>`, `>=`, `&`, `\|`, `^`, `.`, `..` ||||
-| Suffix    | `++`, `--` |        |         |            |             |
-| Circumfix |            |        |         |            | `()`, `[]`, `{}` |
-| Transfix  |            |        | `?:`    |            |             |
+An [https://github.com/Tosty159/Paws/wiki/Operators](operator) is a part of the Paws Language lexicon and is responsible for instructing the program on how to manipulate other components of the program.
 
 # Statements
 The Paws' syntax is built around one fundamental building block, **statements**. Every line in a Paws program must be a statement, which follows the regex
