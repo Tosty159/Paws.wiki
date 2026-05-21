@@ -26,7 +26,7 @@ A pointer is a variable, or a constant, that stores the address of another varia
 Operators are instructions for the program to manipulate any component of the Paws language Lexicon. They are identified by their arity, and their affix notation. **This should be its own wiki page, and the table is incomplete.**
 
 |           |   Unary    | Binary | Ternary | Quaternary | Unspecified |
-|           |------------|--------|---------|------------|-------------|
+|-----------|------------|--------|---------|------------|-------------|
 | Prefix    | `-`, `+`   |        |         |            |             |
 | Infix     |            | `+`, `-`, `*`, `/`, `=`, `+=`, `-=`, `*=`, `/=`, `==`, `<`, `<=`, `>`, `>=`, `&`, `\|`, `^`, `.`, `..` ||||
 | Suffix    | `++`, `--` |        |         |            |             |
