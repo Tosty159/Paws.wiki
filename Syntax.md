@@ -27,8 +27,8 @@ Operators are instructions for the program to manipulate any component of the Pa
 
 |           |   Unary    | Binary | Ternary | Quaternary | Unspecified |
 |           |------------|--------|---------|------------|-------------|
-| Prefix    | `-`        |        |         |            |             |
-| Infix     |            | +, -, *, /, =, +=, -=, *=, /=, ==, <, <=, >, >=, &, |, ^, ., .. | | | |
+| Prefix    | `-`, `+`   |        |         |            |             |
+| Infix     |            | `+`, `-`, `*`, `/`, `=`, `+=`, `-=`, `*=`, `/=`, `==`, `<`, `<=`, `>`, `>=`, `&`, `\|`, `^`, `.`, `..` ||||
 | Suffix    | `++`, `--` |        |         |            |             |
 | Circumfix |            |        |         |            | `()`, `[]`, `{}` |
 | Transfix  |            |        | `?:`    |            |             |
