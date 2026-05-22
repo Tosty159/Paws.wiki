@@ -33,7 +33,7 @@ let x: int = 7;
 let ptr: @int = @x;
 ```
 
-To *dereference* a pointer, to get the value of the data value pointed to, the pointer operator `@` is used. To understand how this operator works, please refer to the [operators'](https://github.com/Tosty159/Paws/wiki/Operators) page of the wiki.
+To *dereference* a pointer, to get the value of the data pointed to, the pointer operator `@` is used here as well. To understand how this operator works, please refer to the [operators'](https://github.com/Tosty159/Paws/wiki/Operators) page of the wiki.
 
 ### Arrays and strings
 Arrays are continuous sequences in memory of elements that have the same data type. To use an array, all we need is a pointer to the first element and to know the size of each element in bytes, and to access every next element all that needs to be done is to add that size of each element to the pointer.
