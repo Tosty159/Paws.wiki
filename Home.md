@@ -7,5 +7,5 @@ Another big feature of it, and I'd say the main characteristic, is its **InterPi
 The Paws programming language has an IR—intermediate representation—because in its goals to be as simple and safe, it needs to be high level, and the IR is the perfect bridge to make machine code and assembly generation easier.
 
 Check out the following pages:
-[Syntax](https://github.com/Tosty159/Paws/wiki/Syntax)
-(Upcoming) Versions
+* [Syntax](https://github.com/Tosty159/Paws/wiki/Syntax)
+* (Upcoming) Versions
