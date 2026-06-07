@@ -3,7 +3,7 @@ Welcome to the Paws wiki!
 Paws is an indie programming language made by yours truly as a side project. I aim to make this language as intuitive as Python, as low level as C, and as safe as Rust.
 
 # Intuition
-The path I took with intuition does not rely on familiarizing programmers from other languages with Paws' syntax, but instead I though to make the syntax revolve around as little concepts as possible, and having as little variations as I could.
+The path I took with intuition does not rely on familiarizing programmers from other languages with Paws' syntax, but instead I though to make the syntax revolve around as little concepts as possible and having as little variations as I could, to make learning the syntax easier for experienced and beginner programmers.
 
 The syntax revolves entirely around its fundamental building block:
 ## Statements
