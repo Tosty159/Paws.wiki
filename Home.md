@@ -29,7 +29,7 @@ On top of the statement, Paws has scopes that are defined using the `{}` [operat
 
 Each scope has its own collection of local symbols that it may manipulate, but after the scope is over, the compiler frees all of the local symbols. Scopes are able to go inside other scopes(just how defining scopes puts them inside the global scope), and this gives the *child scope* access to its *parent scope*'s local symbols and the ability to mutate them(if they aren't constant), but this relationship doesn't work the other way around.
 
-### Control flow
+## Control flow
 Many programming languages treat control flows as statements, such as using `if`, `else`, `while`, `for`, and maybe even `elif`. But Paws does not treat them as statements because they do not contain the identifier, and instead they are [operators](https://github.com/Tosty159/Paws/wiki/Operators) and got a few upgrades. The job of control flows is to summon a sub-routing conditionally and possibly returning a value, so this is the core of all control flows in Paws.
 
 The **if-elif-else** has been reduced to one ternary+ plus operator called the conditional, which can be used like this(this is temporary syntax and WILL be changed in the future):
