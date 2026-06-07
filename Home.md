@@ -8,4 +8,4 @@ The Paws programming language has an IR—intermediate representation—because 
 
 Check out the following pages:
 * [Syntax](https://github.com/Tosty159/Paws/wiki/Syntax)
-* (Upcoming) Versions
+* [Versions](https://github.com/Tosty159/Paws/wiki/Versions)
